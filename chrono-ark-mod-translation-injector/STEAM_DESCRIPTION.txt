@@ -48,7 +48,7 @@ The mod name keys are for organization only — all entries are flattened into a
 
 [h2]How Translations Are Made[/h2]
 
-Translations are generated using [b]Claude Sonnet 4.6[/b] via the [url=https://github.com/steve1316/chrono-ark-translator]Chrono Ark Translator[/url], a full-stack translation management tool built specifically for localizing Chrono Ark Workshop mods.
+Translations are generated using [b]Claude Sonnet 4.6[/b] via the [url=https://github.com/steve1316/steam-workshop-mod-translator]Steam Workshop Mod Translator[/url], a full-stack translation management tool for localizing Steam Workshop mods.
 
 The translator extracts strings from mod CSVs, DLLs, and GData JSON files, then processes them through AI with a two-tier glossary system — a global base-game glossary for consistent Chrono Ark terminology and per-mod custom glossaries for character-specific terms. Translations are processed in batches with glossary review between each batch to catch and correct terminology.
 
